@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: react-nginx-Deployment
+  name: react-nginx-deployment
 spec:
   replicas: 2
   selector:
@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: react-nginx
-          image: dhanush2204/nginx-practice:v1
+          image: dhanush2204/firstone:v3
           ports:
             - containerPort: 80
           resources:
